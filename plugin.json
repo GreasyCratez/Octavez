@@ -1,0 +1,29 @@
+{
+  "name": "Octavez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Pipz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "OCTAVEZ",
+  "knobs": [
+    { "parameter": 3, "label": "-1 Oct" },
+    { "parameter": 4, "label": "+1 Oct" },
+    { "parameter": 1, "label": "Dry" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 5, "label": "+2 Oct" },
+    { "parameter": 9, "label": "Filter" },
+    { "parameter": 10, "label": "Detune" }
+  ],
+  "file32": "VST/octavez-arm32.so",
+  "file64": "VST/octavez-arm64.so",
+  "description": "Octavez: polyphonic, organ-like octaves for chords, drums and samples: two octaves down, one down, one up and two up, each on its own fader, with a per-note swell, a resonant low-pass and detune.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

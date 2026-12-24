@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "octavez",
+  "kind": "effect",
+  "style": "pitch-vocal",
+  "family": "Mod",
+  "tags": ["octave", "pitch-shifter", "polyphonic", "organ", "filter", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "pitch-shifter", "filter", "stereo"],
+  "vst3": "Fx|Pitch Shift"
+}
